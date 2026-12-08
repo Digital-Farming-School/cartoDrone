@@ -143,7 +143,7 @@ Avant le rendu, renommez ce fichier en `CONSIGNE.md` et créez votre propre `REA
 
 ## Ressources
 
-- Les cours et exercices des briefs 1 et 2 : HTML, CSS et JavaScript. En particulier : le formulaire (HTML 11, JS chapitre 08 et exercice 10), le menu (CSS 05, JS 05), le responsive (CSS 09), la vidéo (JS 08), l'accessibilité (HTML 14), le débogage (JS 12) et le modèle de documentation (JS 13).
+- Les cours et exercices des briefs 1 et 2 : HTML, CSS et JavaScript.
 - [MDN en français : HTML](https://developer.mozilla.org/fr/docs/Web/HTML) · [CSS](https://developer.mozilla.org/fr/docs/Web/CSS) · [JavaScript](https://developer.mozilla.org/fr/docs/Web/JavaScript)
 - [Documentation de GitHub Pages](https://docs.github.com/fr/pages)
 
