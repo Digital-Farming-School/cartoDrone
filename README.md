@@ -6,7 +6,7 @@ Ce dépôt est le **point de départ** de votre site CartoDrone : un site web st
 
 Le dépôt ne contient **ni design ni code** : seulement la structure, des pages vides et un modèle de données. Le design, c'est **votre maquette** ; le contenu, c'est **votre terrain** ; le JavaScript, c'est **vous**.
 
-> Le brief (PDF) fait foi. Ce fichier en est la liste de contrôle.
+> Le brief (PDF) fait foi. Ce fichier en est la liste de contrôle. lien: https://drive.google.com/file/d/1DercEqi35JPF_cBH-5QzghyamAthwwjk/view?usp=sharing
 
 ## Démarrer
 
